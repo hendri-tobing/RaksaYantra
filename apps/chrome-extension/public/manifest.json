@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Raksayantra — Zero-Trust Hybrid AI PII Airlock",
+  "version": "1.0.0",
+  "description": "Highlight sensitive text on Gmail, Docs, Jira, or EHR portals and run it through the Firebase AI Logic On-Device PII Airlock.",
+  "permissions": [
+    "sidePanel",
+    "activeTab",
+    "contextMenus",
+    "storage"
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "side_panel": {
+    "default_path": "sidepanel.html"
+  },
+  "action": {
+    "default_title": "Open Raksayantra Hybrid AI Airlock"
+  }
+}

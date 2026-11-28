@@ -1,0 +1,25 @@
+{
+  "name": "raksayantra-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Raksayantra — Zero-Trust Hybrid AI PII Airlock & Prompt Firewall (#BuildHybridAI 2026)",
+  "license": "Apache-2.0",
+  "workspaces": [
+    "packages/*",
+    "apps/web-studio",
+    "apps/chrome-extension"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace=apps/web-studio",
+    "build": "npm run build --workspace=packages/raksayantra-core && npm run build --workspace=apps/web-studio && npm run build --workspace=apps/chrome-extension",
+    "test": "vitest run",
+    "typecheck": "npm run typecheck --workspace=packages/raksayantra-core && npm run typecheck --workspace=apps/web-studio && npm run typecheck --workspace=apps/chrome-extension"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.2",
+    "vitest": "^3.0.5"
+  },
+  "dependencies": {
+    "firebase": "^13.3.0"
+  }
+}
